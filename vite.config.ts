@@ -6,4 +6,7 @@ export default defineConfig({
   build: {
     target: 'esnext',
   },
+  server: {
+    allowedHosts: true, // allow all hosts for running in codesandbox
+  },
 });
